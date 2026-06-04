@@ -1,0 +1,13 @@
+2026-06-04 23:18:33,815 - INFO - SUCCESS - Rows Loaded: 10
+2026-06-04 23:20:36,237 - INFO - SUCCESS - Rows Loaded: 10
+2026-06-04 23:20:36,244 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-04 23:20:36,245 - INFO - Added job "etl_pipeline" to job store "default"
+2026-06-04 23:20:36,245 - INFO - Scheduler started
+2026-06-04 23:24:26,558 - INFO - SUCCESS - Rows Loaded: 10
+2026-06-04 23:31:35,058 - INFO - SUCCESS - Rows Loaded: 10
+2026-06-04 23:32:33,844 - INFO - SUCCESS - Rows Loaded: 10
+2026-06-04 23:38:47,698 - INFO - SUCCESS - Rows Loaded: 10
+2026-06-04 23:40:26,810 - INFO - SUCCESS - Rows Loaded: 10
+2026-06-04 23:45:28,906 - ERROR - FAILED - Database verification failed: 'charmap' codec can't encode character '\U0001f464' in position 2: character maps to <undefined>
+2026-06-04 23:45:44,193 - INFO - SUCCESS - Rows Loaded: 10
+2026-06-04 23:46:17,331 - INFO - SUCCESS - Rows Loaded: 10
